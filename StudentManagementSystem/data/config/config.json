@@ -1,0 +1,9 @@
+{
+  "theme": "light",
+  "export_path": "/home/lokesh/Desktop/StudentManagementSystem/data/exports",
+  "backup_path": "/home/lokesh/Desktop/StudentManagementSystem/data/backups",
+  "pagination_size": 25,
+  "session_timeout_minutes": 30,
+  "max_failed_login_attempts": 5,
+  "login_lockout_minutes": 15
+}
